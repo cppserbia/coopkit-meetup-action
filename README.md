@@ -212,7 +212,7 @@ The action adds them to the event JSON as `speaker` (`name`, `bioMarkdown`, `soc
 - **`speaker-name` gates the rest.** With it empty, no speaker is sent, even if the other `speaker-*` inputs are set.
 - **Profile links are classified by host** into Meetup's services (LinkedIn, X/Twitter, Instagram, Facebook, …). Anything else, such as a personal site or GitHub, is sent as `OTHER`.
 - **The photo is a separate opt-in.** The headshot (`speaker-avatar-url`) is uploaded to the event and attached to the speaker profile only when `coopkit.config.json` also sets `"speakerPhoto": true` (or a list of group urlnames, like `speakerDetails`). Without it the URL is ignored, so passing it is always safe.
-- **Version requirements.** Speaker profiles need `@coopkit/meetup >= 0.3.0`; the speaker photo needs `>= 0.4.0`. The default `package-version: 0` resolves to the latest 0.x release, which covers both.
+- **Version requirements.** Speaker profiles need `@coopkit/meetup >= 0.3.0`; the speaker photo needs `>= 0.4.0`, which is not released yet. The default `package-version: 0` resolves to the latest 0.x release, so it picks up the photo support once that is out.
 
 Callers that don't set the `speaker-*` inputs get exactly the same event JSON as before.
 
